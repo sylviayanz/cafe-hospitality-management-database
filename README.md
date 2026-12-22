@@ -16,20 +16,21 @@ Designed an Entity Relationship Diagram (ERD) and relational model consisting of
 
 Applied normalization through Third Normal Form (3NF) to organize data into related tables, reduce redundancy, and improve data consistency.
 
-## Database Normalization
-
-Applied normalization through Third Normal Form (3NF) to reduce data redundancy and improve data consistency.
-
 ### Normalized Database Tables
 
-<img width="2156" height="824" alt="Screenshot 2026-12-21 at 7 31 54 PM" src="https://github.com/user-attachments/assets/08eede63-3d86-4c35-b940-90f316e57111" />
-<img width="2151" height="919" alt="Screenshot 2026-12-21 at 7 31 31 PM" src="https://github.com/user-attachments/assets/193af0dd-9466-4bfb-928a-6d8634d215cc" />
+<img width="2156" height="824" alt="Normalized Database Tables 1" src="https://github.com/user-attachments/assets/08eede63-3d86-4c35-b940-90f316e57111" />
+
+<img width="2151" height="919" alt="Normalized Database Tables 2" src="https://github.com/user-attachments/assets/193af0dd-9466-4bfb-928a-6d8634d215cc" />
 
 [View Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 
-### SQL Queries & Business Reporting
+## Database Implementation
 
-Created SQL queries to analyze branch revenue and menu item popularity, transforming transactional data into actionable operational insights.
+Implemented the normalized relational model in Microsoft Access using SQL DDL and DML to create database structures and manage records.
+
+## SQL Queries & Business Reporting
+
+Created SQL queries to analyze branch revenue and menu item popularity, transforming transactional data into operational insights.
 
 **Revenue by Branch**
 
@@ -43,10 +44,6 @@ Created SQL queries to analyze branch revenue and menu item popularity, transfor
 
 - [Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 - [Download Microsoft Access Database (.accdb)](https://drive.google.com/file/d/15ywJ7hu2mBGUiTERgbV2z9U5zHORACsV/view?usp=sharing)
-
-## Technical Skills
-
-Relational Database Design · Entity Relationship Modeling · Database Normalization (3NF) · Primary & Foreign Keys · SQL · DDL · DML · Microsoft Access
 
 ## Technical Skills
 
