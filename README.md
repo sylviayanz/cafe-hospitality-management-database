@@ -16,15 +16,14 @@ Designed an Entity Relationship Diagram (ERD) and relational model consisting of
 
 Applied normalization through Third Normal Form (3NF) to organize data into related tables, reduce redundancy, and improve data consistency.
 
+## Database Normalization
+
+Applied normalization through Third Normal Form (3NF) to reduce data redundancy and improve data consistency.
+
 ### Normalized Database Tables
 
-<img width="1215" alt="Normalized Database Tables" src="https://github.com/user-attachments/assets/43cd7b07-4ffe-4978-90cd-8793e897848a" />
-
-### Normalization Results
-
-<img width="1354" alt="Normalized Database Records" src="YOUR_NORMALIZATION_IMAGE_URL_1" />
-
-<img width="1354" alt="Normalized Database Records" src="YOUR_NORMALIZATION_IMAGE_URL_2" />
+<img width="2156" height="824" alt="Screenshot 2026-12-21 at 7 31 54 PM" src="https://github.com/user-attachments/assets/08eede63-3d86-4c35-b940-90f316e57111" />
+<img width="2151" height="919" alt="Screenshot 2026-12-21 at 7 31 31 PM" src="https://github.com/user-attachments/assets/193af0dd-9466-4bfb-928a-6d8634d215cc" />
 
 [View Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 
