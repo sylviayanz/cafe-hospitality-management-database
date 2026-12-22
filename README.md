@@ -40,7 +40,7 @@ Developed queries, forms, and reports in Microsoft Access to support data retrie
 
 - [Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 - [Download Microsoft Access Database (.accdb)](https://drive.google.com/file/d/15ywJ7hu2mBGUiTERgbV2z9U5zHORACsV/view?usp=sharing)
-- 
+
 ## Technical Skills
 
 Relational Database Design · Entity Relationship Modeling · Database Normalization (3NF) · Primary & Foreign Keys · SQL · DDL · DML · Microsoft Access
