@@ -34,16 +34,24 @@ Developed queries, forms, and reports in Microsoft Access to support data retrie
 
 ### SQL Queries & Business Reporting
 
-Developed SQL queries to extract operational insights and generate business reports, including branch-level revenue analysis and popular menu item analysis.
+Created SQL queries to analyze branch revenue and menu item popularity, transforming transactional data into actionable operational insights.
 
-<img width="1243" alt="Microsoft Access Query Example" src="https://github.com/user-attachments/assets/8d4662bf-5104-435d-b968-697cfa2d5c51" />
+**Revenue by Branch**
 
-<img width="1224" alt="Microsoft Access Form or Report Example" src="https://github.com/user-attachments/assets/3e1009cb-333c-4f0f-b0e3-dae273151509" />
+<img width="1243" alt="Revenue by Branch Report" src="https://github.com/user-attachments/assets/8d4662bf-5104-435d-b968-697cfa2d5c51" />
+
+**Most Popular Menu Items**
+
+<img width="1224" alt="Most Popular Menu Items Report" src="https://github.com/user-attachments/assets/3e1009cb-333c-4f0f-b0e3-dae273151509" />
 
 ## Project Files
 
 - [Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 - [Download Microsoft Access Database (.accdb)](https://drive.google.com/file/d/15ywJ7hu2mBGUiTERgbV2z9U5zHORACsV/view?usp=sharing)
+
+## Technical Skills
+
+Relational Database Design · Entity Relationship Modeling · Database Normalization (3NF) · Primary & Foreign Keys · SQL · DDL · DML · Microsoft Access
 
 ## Technical Skills
 
