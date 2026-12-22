@@ -1,6 +1,3 @@
-# cafe-hospitality-management-database
-
-
 # Multi-Branch Cafe Hospitality Management Database
 
 **Tools:** Microsoft Access, SQL
@@ -11,30 +8,39 @@ Designed and implemented a relational database for multi-branch cafe operations,
 
 ## Database Architecture
 
-Designed an ERD and relational model consisting of 13 interconnected tables with primary and foreign key relationships.
+Designed an Entity Relationship Diagram (ERD) and relational model consisting of 13 interconnected tables with primary and foreign key relationships.
 
-<img width="1215" height="736" alt="Cafe_schema" src="https://github.com/user-attachments/assets/43cd7b07-4ffe-4978-90cd-8793e897848a" />
+<img width="1215" alt="Cafe Relational Database Schema" src="https://github.com/user-attachments/assets/43cd7b07-4ffe-4978-90cd-8793e897848a" />
 
 ## Database Normalization
 
-Applied Third Normal Form (3NF) to reduce data redundancy and improve data organization.
-https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035
+Applied normalization through Third Normal Form (3NF) to reduce data redundancy and improve data consistency.
 
+[View Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 
 ## Database Implementation
 
-Implemented the database in Microsoft Access using SQL DDL and DML. Developed queries, forms, and reports for data management and retrieval.
-<img width="2151" height="919" alt="Screenshot 2026-12-21 at 7 31 31 PM" src="https://github.com/user-attachments/assets/31f93971-a7e5-4fc2-b738-2fcd2c4cd633" />
+Implemented the relational model in Microsoft Access, establishing table relationships and using SQL DDL and DML to create and manage database structures and records.
 
-<img width="2156" height="824" alt="Screenshot 2026-12-21 at 7 31 54 PM" src="https://github.com/user-attachments/assets/2e686a01-cd59-4f53-9658-571c78373844" />
+### Table Relationships
 
+<img width="2151" alt="Microsoft Access Table Relationships" src="https://github.com/user-attachments/assets/31f93971-a7e5-4fc2-b738-2fcd2c4cd633" />
 
+### Queries, Forms & Reports
+
+Developed queries, forms, and reports in Microsoft Access to support data retrieval, data entry, and operational reporting.
+
+<img width="2156" alt="Microsoft Access Database Interface" src="https://github.com/user-attachments/assets/2e686a01-cd59-4f53-9658-571c78373844" />
+
+<img width="1243" alt="Microsoft Access Query Example" src="https://github.com/user-attachments/assets/8d4662bf-5104-435d-b968-697cfa2d5c51" />
+
+<img width="1224" alt="Microsoft Access Form or Report Example" src="https://github.com/user-attachments/assets/3e1009cb-333c-4f0f-b0e3-dae273151509" />
 
 ## Project Files
 
-- [Normalization Documentation]([documentation/normalization-3nf.pdf](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035))
-- [Microsoft Access Database & SQL Query](database/cafe_management.accdb)
-
+- [Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
+- [Download Microsoft Access Database (.accdb)](https://drive.google.com/file/d/15ywJ7hu2mBGUiTERgbV2z9U5zHORACsV/view?usp=sharing)
+- 
 ## Technical Skills
 
-Relational Database Design · ERD · 3NF · SQL · DDL · DML · Microsoft Access
+Relational Database Design · Entity Relationship Modeling · Database Normalization (3NF) · Primary & Foreign Keys · SQL · DDL · DML · Microsoft Access
