@@ -1,26 +1,39 @@
 # cafe-hospitality-management-database
 
+
 # Multi-Branch Cafe Hospitality Management Database
 
 **Tools:** Microsoft Access, SQL
 
-## Overview
-Designed and implemented a relational database for multi-branch cafe operations, covering branch management, employees, inventory, supplier purchases, customer orders, financial transactions, and membership programs.
+## Project Overview
 
-## Database Design
-- Designed an ERD and relational model with 13 interconnected tables.
-- Established primary and foreign key relationships.
-- Applied Third Normal Form (3NF) normalization to reduce data redundancy.
+Designed and implemented a relational database for multi-branch cafe operations, covering branch management, employees, inventory, purchasing, customer orders, financial transactions, and membership programs.
 
-## Implementation
-- Implemented the relational model in Microsoft Access.
-- Used SQL DDL and DML for database creation and data manipulation.
-- Developed queries, forms, and reports for data management and retrieval.
+## Database Architecture
 
-## Project Structure
-- `documentation/`: Relational model, Access relationships, and normalization documentation.
-- `sql/`: SQL DDL and DML scripts.
-- `database/`: Microsoft Access database file.
+Designed an ERD and relational model consisting of 13 interconnected tables with primary and foreign key relationships.
 
-## Skills Demonstrated
+<img width="1215" height="736" alt="Cafe_schema" src="https://github.com/user-attachments/assets/43cd7b07-4ffe-4978-90cd-8793e897848a" />
+
+## Database Normalization
+
+Applied Third Normal Form (3NF) to reduce data redundancy and improve data organization.
+
+
+
+## Database Implementation
+
+Implemented the database in Microsoft Access using SQL DDL and DML. Developed queries, forms, and reports for data management and retrieval.
+
+
+
+
+## Project Files
+
+- [SQL Scripts](sql/)
+- [Normalization Documentation](documentation/normalization-3nf.pdf)
+- [Microsoft Access Database](database/cafe_management.accdb)
+
+## Technical Skills
+
 Relational Database Design · ERD · 3NF · SQL · DDL · DML · Microsoft Access
