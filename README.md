@@ -18,21 +18,22 @@ Designed an ERD and relational model consisting of 13 interconnected tables with
 ## Database Normalization
 
 Applied Third Normal Form (3NF) to reduce data redundancy and improve data organization.
-
+https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035
 
 
 ## Database Implementation
 
 Implemented the database in Microsoft Access using SQL DDL and DML. Developed queries, forms, and reports for data management and retrieval.
+<img width="2151" height="919" alt="Screenshot 2026-12-21 at 7 31 31 PM" src="https://github.com/user-attachments/assets/31f93971-a7e5-4fc2-b738-2fcd2c4cd633" />
 
+<img width="2156" height="824" alt="Screenshot 2026-12-21 at 7 31 54 PM" src="https://github.com/user-attachments/assets/2e686a01-cd59-4f53-9658-571c78373844" />
 
 
 
 ## Project Files
 
-- [SQL Scripts](sql/)
-- [Normalization Documentation](documentation/normalization-3nf.pdf)
-- [Microsoft Access Database](database/cafe_management.accdb)
+- [Normalization Documentation]([documentation/normalization-3nf.pdf](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035))
+- [Microsoft Access Database & SQL Query](database/cafe_management.accdb)
 
 ## Technical Skills
 
