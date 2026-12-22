@@ -32,7 +32,7 @@ Developed queries, forms, and reports in Microsoft Access to support data retrie
 
 <img width="2156" alt="Microsoft Access Database Interface" src="https://github.com/user-attachments/assets/2e686a01-cd59-4f53-9658-571c78373844" />
 
-###SQL Queries & Business Reporting
+### SQL Queries & Business Reporting
 
 Developed SQL queries to extract operational insights and generate business reports, including branch-level revenue analysis and popular menu item analysis.
 
