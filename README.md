@@ -27,20 +27,6 @@ Applied normalization through Third Normal Form (3NF) to reduce data redundancy 
 
 [View Database Normalization Documentation](https://docs.google.com/spreadsheets/d/1FfGPXJ5GipsnDchwVyTFkWke05xatvdxYkKEv2RJms4/edit?gid=499208035#gid=499208035)
 
-## Database Implementation
-
-Implemented the relational model in Microsoft Access, establishing table relationships and using SQL DDL and DML to create and manage database structures and records.
-
-### Table Relationships
-
-<img width="2151" alt="Microsoft Access Table Relationships" src="https://github.com/user-attachments/assets/31f93971-a7e5-4fc2-b738-2fcd2c4cd633" />
-
-### Queries, Forms & Reports
-
-Developed queries, forms, and reports in Microsoft Access to support data retrieval, data entry, and operational reporting.
-
-<img width="2156" alt="Microsoft Access Database Interface" src="https://github.com/user-attachments/assets/2e686a01-cd59-4f53-9658-571c78373844" />
-
 ### SQL Queries & Business Reporting
 
 Created SQL queries to analyze branch revenue and menu item popularity, transforming transactional data into actionable operational insights.
